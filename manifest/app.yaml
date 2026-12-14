@@ -22,7 +22,7 @@ spec:
     spec:
       containers:
       - name: hello-kubernetes
-        image: mickramah/iot-image:v1
+        image: mickramah/iot-image:v2
         ports:
         - containerPort: 8080
 ---
