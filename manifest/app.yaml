@@ -22,7 +22,7 @@ spec:
     spec:
       containers:
       - name: hello-kubernetes
-        image: paulbouwer/hello-kubernetes:1.11
+        image: mickramah/iot-image:v1
         ports:
         - containerPort: 8080
         env:
